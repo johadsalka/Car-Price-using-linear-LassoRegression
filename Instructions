@@ -1,0 +1,7 @@
+- Title - Car Price Prediction using multiple models
+- Steps included -
+1. car price data.
+2. Pre Processing.
+3. Train Test Split
+4. Linear and Lasso Regression Model
+- Output - By training the model it will be able to predict the price of car.
